@@ -1,0 +1,6 @@
+logo_vri.png           -> logotipo oficial da VRI (fundo azul), usado na interface e nos PDFs.
+logo_vri_original.png  -> arquivo original recebido (238 x 106 px).
+icon.png/.ico/.icns    -> ícone do aplicativo (símbolo da VRI), gerado a partir do logotipo.
+
+Para trocar por uma versão em maior resolução, basta sobrescrever logo_vri.png com o mesmo nome
+(PNG, de preferência com 600 px de largura ou mais).
